@@ -83,6 +83,7 @@
           <span class="field-group-label">What are you looking for? <span class="req">*</span> <span style="font-weight:500;color:var(--text-muted);">(Select all that apply)</span></span>
           <div class="pill-checks" id="servicesGroup">
             <label class="pill-check"><input type="checkbox" name="services" value="Custom Digital Character / Virtual Brand Ambassador" data-key="custom_character"><span>Custom Digital Character</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="Custom 3D Brand Mascot & Talking Spokescharacter" data-key="brand_mascot"><span>Custom 3D Brand Mascot</span></label>
             <label class="pill-check"><input type="checkbox" name="services" value="Digital Product Ads & Paid Social Creative" data-key="digital_ads"><span>Digital Product Ads</span></label>
             <label class="pill-check"><input type="checkbox" name="services" value="Commercial Video Reels & Living Loops" data-key="video_reels"><span>Video Reels &amp; Loops</span></label>
             <label class="pill-check"><input type="checkbox" name="services" value="Book Existing Virtual Talent (Elena Cross)" data-key="elena_cross"><span>Book Elena Cross</span></label>
@@ -98,6 +99,7 @@
           <select id="inqCharType" name="character_type">
             <option value="">Select an option (optional)</option>
             <option value="Build a brand-new exclusive custom digital character for my business">Build a brand-new exclusive digital character for my business</option>
+            <option value="Build a custom 3D animated brand mascot &amp; talking spokescharacter (Gecko Realty style)">Build a custom 3D animated brand mascot (like Gordon the Gecko)</option>
             <option value="Book existing virtual talent (Elena Cross) for a brand campaign">Book existing virtual talent (Elena Cross) for a brand campaign</option>
             <option value="Integrate real products into digital ads &amp; commercial Reels">Integrate real products into digital ads &amp; commercial Reels</option>
             <option value="Post-production (DaVinci retouching, color grading, SuperScale video)">Post-production (DaVinci retouching, grading, SuperScale video)</option>
@@ -189,8 +191,9 @@
         if (match) match.checked = true;
         const charSel = document.getElementById('inqCharType');
         if (svc === 'custom_character' && charSel) charSel.selectedIndex = 1;
-        if (svc === 'elena_cross' && charSel) charSel.selectedIndex = 2;
-        if (svc === 'digital_ads' && charSel) charSel.selectedIndex = 3;
+        if (svc === 'brand_mascot' && charSel) charSel.selectedIndex = 2;
+        if (svc === 'elena_cross' && charSel) charSel.selectedIndex = 3;
+        if (svc === 'digital_ads' && charSel) charSel.selectedIndex = 4;
       }
     });
 
