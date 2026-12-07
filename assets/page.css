@@ -45,8 +45,46 @@ th { color: var(--text-white); font-weight: 700; }
 .mini-card p { font-size: 14px; margin-bottom: 0; }
 footer.site-footer { max-width: 860px; margin: 40px auto 0; padding: 24px 20px 0; text-align: center; font-size: 13.5px; color: var(--text-muted); }
 footer.site-footer a { color: var(--text-sub); text-decoration: none; margin: 0 10px; display: inline-block; }
+
+/* Business & Studio Inquiry Page */
+.inquiry-shell { max-width: 1120px; margin: 44px auto 0; padding: 0 20px; display: grid; grid-template-columns: 0.88fr 1.12fr; gap: 28px; align-items: start; }
+.inquiry-sidebar { display: grid; gap: 20px; position: sticky; top: 90px; }
+.inquiry-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 20px; padding: 34px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45); }
+.privacy-box { background: rgba(0, 242, 254, 0.07); border: 1px solid rgba(0, 242, 254, 0.3); border-radius: 14px; padding: 18px 20px; margin: 18px 0 6px; }
+.privacy-box strong { display: block; color: var(--studio-cyan); font-family: 'Outfit', sans-serif; font-size: 15.5px; margin-bottom: 5px; }
+.privacy-box p { font-size: 13.8px; color: var(--text-sub); margin-bottom: 0; line-height: 1.6; }
+.steps-list { list-style: none; padding-left: 0; display: grid; gap: 11px; margin-top: 10px; }
+.steps-list li { display: flex; gap: 10px; font-size: 14px; color: var(--text-sub); margin-bottom: 0; }
+.steps-list li span { color: var(--studio-cyan); font-weight: 800; flex-shrink: 0; }
+.inquiry-form { display: grid; gap: 20px; }
+.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field label, .field-group-label { display: block; font-size: 13px; font-weight: 700; color: var(--text-white); margin-bottom: 7px; }
+.field .req, .field-group-label .req { color: #f72585; }
+.field input, .field select, .field textarea { width: 100%; padding: 12px 14px; border-radius: 11px; border: 1px solid rgba(255, 255, 255, 0.14); background: #070b14; color: var(--text-white); font: inherit; font-size: 14.5px; transition: border-color 0.2s, box-shadow 0.2s; }
+.field select option { background: #0d1527; color: #f8fafc; }
+.field textarea { min-height: 130px; resize: vertical; line-height: 1.6; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--studio-cyan); box-shadow: 0 0 0 3px rgba(0, 242, 254, 0.15); }
+.pill-checks { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill-check { position: relative; display: inline-flex; align-items: center; cursor: pointer; }
+.pill-check input { position: absolute; opacity: 0; pointer-events: none; }
+.pill-check span { display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--text-sub); background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.14); transition: all 0.18s ease; user-select: none; }
+.pill-check:hover span { border-color: rgba(0, 242, 254, 0.45); color: #fff; }
+.pill-check input:checked + span { background: linear-gradient(135deg, rgba(79, 124, 255, 0.34), rgba(0, 242, 254, 0.26)); border-color: var(--studio-cyan); color: #fff; box-shadow: 0 0 14px rgba(0, 242, 254, 0.22); }
+.submit-btn { width: 100%; padding: 14px 24px; border: none; border-radius: 999px; cursor: pointer; font: inherit; font-size: 15.5px; font-weight: 800; color: #070b14; background: linear-gradient(135deg, var(--cobalt), var(--studio-cyan)); box-shadow: 0 8px 24px rgba(0, 242, 254, 0.28); transition: transform 0.2s, box-shadow 0.2s; }
+.submit-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0, 242, 254, 0.42); }
+.submit-btn:disabled { opacity: 0.65; cursor: wait; transform: none; }
+.form-status { font-size: 14px; font-weight: 600; min-height: 20px; border-radius: 10px; }
+.form-status.error { color: #fca5a5; background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.35); padding: 12px 14px; }
+.inquiry-success { display: none; text-align: center; padding: 24px 12px; }
+.inquiry-success .ref-badge { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: var(--studio-cyan); background: rgba(0, 242, 254, 0.12); border: 1px solid rgba(0, 242, 254, 0.35); padding: 6px 14px; border-radius: 999px; margin: 14px 0 18px; }
+
+@media (max-width: 860px) {
+  .inquiry-shell { grid-template-columns: 1fr; }
+  .inquiry-sidebar { position: static; }
+  .form-row-2 { grid-template-columns: 1fr; }
+}
 @media (max-width: 640px) {
   header.site-header { position: static; }
-  .policy-card { padding: 28px 22px; }
+  .policy-card, .inquiry-card { padding: 26px 20px; }
   h1 { font-size: 26px; }
 }

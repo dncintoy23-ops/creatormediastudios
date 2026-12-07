@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start a Project • Business &amp; Studio Inquiry • Creator Media Studios</title>
+  <meta name="description" content="Submit a private business inquiry to Creator Media Studios for custom digital characters, commercial digital ads, video reels, DaVinci retouching, or 3D studio production.">
+  <link rel="canonical" href="https://creatormediastudios.com/contact.html">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/page.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-badge">C</div>
+        <div class="brand-text">
+          <strong>Creator Media Studios</strong>
+          <span>Creatormediastudios.com &bull; CreatorMediaLab</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#business-digital">Digital Ads &amp; Characters</a>
+        <a href="index.html#assets">Presets &amp; LUTs</a>
+        <a href="index.html#services">Studio Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="btn-cta" aria-current="page">Start a Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="inquiry-shell">
+    <aside class="inquiry-sidebar">
+      <div class="inquiry-card">
+        <div class="badge-row">
+          <span class="badge">BUSINESS &amp; STUDIO INQUIRY</span>
+        </div>
+        <h1>Tell us what your brand is building.</h1>
+        <p style="font-size:15px;color:var(--text-sub);margin-top:8px;">Commission a custom digital brand character, commercial digital ad suite, 9:16/16:9 promo reels, DaVinci Resolve grading &amp; retouching, or 3D product assets.</p>
+
+        <div class="privacy-box">
+          <strong>Private Review Desk &bull; Zero Cold Spam</strong>
+          <p>Your project brief goes straight to our studio inbox for personal review. There is no exposed phone line or public email—once reviewed, we reply directly to your work email within 24–48 business hours.</p>
+        </div>
+
+        <h2 style="margin-top:22px;">How we work</h2>
+        <ul class="steps-list">
+          <li><span>1.</span><div><strong>Scope Review:</strong> We review your product, platforms, timeline, and budget range.</div></li>
+          <li><span>2.</span><div><strong>Tailored Proposal:</strong> Receive clear pricing options, deliverables, and schedule via email.</div></li>
+          <li><span>3.</span><div><strong>Proofs &amp; Delivery:</strong> Review visual concepts before receiving final broadcast-ready files.</div></li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="inquiry-card">
+      <form class="inquiry-form" id="inquiryForm" onsubmit="handleInquirySubmit(event)" novalidate>
+        <div class="form-row-2">
+          <div class="field">
+            <label for="inqName">Your Name <span class="req">*</span></label>
+            <input id="inqName" name="name" type="text" required autocomplete="name" placeholder="Jane Smith">
+          </div>
+          <div class="field">
+            <label for="inqCompany">Business / Brand Name</label>
+            <input id="inqCompany" name="company" type="text" autocomplete="organization" placeholder="Lumina Skincare">
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field">
+            <label for="inqEmail">Work Email <span class="req">*</span></label>
+            <input id="inqEmail" name="email" type="email" required autocomplete="email" placeholder="jane@yourbrand.com">
+          </div>
+          <div class="field">
+            <label for="inqWebsite">Website or Social Handle</label>
+            <input id="inqWebsite" name="website_url" type="text" placeholder="https://yourbrand.com or @yourbrand">
+          </div>
+        </div>
+
+        <div>
+          <span class="field-group-label">What are you looking for? <span class="req">*</span> <span style="font-weight:500;color:var(--text-muted);">(Select all that apply)</span></span>
+          <div class="pill-checks" id="servicesGroup">
+            <label class="pill-check"><input type="checkbox" name="services" value="Custom Digital Character / Virtual Brand Ambassador" data-key="custom_character"><span>Custom Digital Character</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="Digital Product Ads & Paid Social Creative" data-key="digital_ads"><span>Digital Product Ads</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="Commercial Video Reels & Living Loops" data-key="video_reels"><span>Video Reels &amp; Loops</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="Book Existing Virtual Talent (Elena Cross)" data-key="elena_cross"><span>Book Elena Cross</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="DaVinci Photo Retouching, Relighting & Color Grading" data-key="retouching"><span>Retouching &amp; Color Grading</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="2D to 3D PBR Models (GLB / STL)" data-key="3d_assets"><span>3D Models (GLB / STL)</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="Ongoing Monthly Brand Creative Retainer" data-key="retainer"><span>Monthly Ad Retainer</span></label>
+            <label class="pill-check"><input type="checkbox" name="services" value="Digital Asset / Policy Support" data-key="support"><span>Store / Support Question</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="inqCharType">Digital Character / Talent Scope</label>
+          <select id="inqCharType" name="character_type">
+            <option value="">Select an option (optional)</option>
+            <option value="Build a brand-new exclusive custom digital character for my business">Build a brand-new exclusive digital character for my business</option>
+            <option value="Book existing virtual talent (Elena Cross) for a brand campaign">Book existing virtual talent (Elena Cross) for a brand campaign</option>
+            <option value="Integrate real products into digital ads &amp; commercial Reels">Integrate real products into digital ads &amp; commercial Reels</option>
+            <option value="Post-production (DaVinci retouching, color grading, SuperScale video)">Post-production (DaVinci retouching, grading, SuperScale video)</option>
+            <option value="Not sure yet — looking for studio recommendations">Not sure yet — looking for studio recommendations</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="field-group-label">Deliverables &amp; Platforms Needed <span style="font-weight:500;color:var(--text-muted);">(Optional)</span></span>
+          <div class="pill-checks" id="deliverablesGroup">
+            <label class="pill-check"><input type="checkbox" name="deliverables" value="Instagram Reels / TikTok (9:16)"><span>9:16 Reels / TikTok</span></label>
+            <label class="pill-check"><input type="checkbox" name="deliverables" value="Paid Meta / Feed Carousels (4:5 & 1:1)"><span>4:5 &amp; 1:1 Paid Feed Ads</span></label>
+            <label class="pill-check"><input type="checkbox" name="deliverables" value="Website / YouTube / X Hero (16:9)"><span>16:9 Web &amp; X Hero</span></label>
+            <label class="pill-check"><input type="checkbox" name="deliverables" value="Editable Layered PSD Ad Cards"><span>Editable .PSD Ad Cards</span></label>
+            <label class="pill-check"><input type="checkbox" name="deliverables" value="3D PBR Models / Turntables"><span>3D PBR / STL Files</span></label>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field">
+            <label for="inqBudget">Estimated Budget Range</label>
+            <select id="inqBudget" name="budget">
+              <option value="">Select budget range</option>
+              <option value="Under $500">Under $500</option>
+              <option value="$500 - $1,500">$500 – $1,500</option>
+              <option value="$1,500 - $3,500">$1,500 – $3,500</option>
+              <option value="$3,500 - $7,500">$3,500 – $7,500</option>
+              <option value="$7,500+ / Ongoing Retainer">$7,500+ / Ongoing Retainer</option>
+              <option value="Need a custom quote">Not sure yet — need a custom quote</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="inqTimeline">Target Timeline</label>
+            <select id="inqTimeline" name="timeline">
+              <option value="">Select target timeline</option>
+              <option value="ASAP (1-2 weeks)">ASAP (1–2 weeks)</option>
+              <option value="Within 30 days">Within 30 days</option>
+              <option value="1-3 months">1–3 months</option>
+              <option value="Flexible / Exploring options">Flexible / Planning ahead</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="inqBrief">Project Details, Product &amp; Goals <span class="req">*</span></label>
+          <textarea id="inqBrief" name="brief" required placeholder="Share your product or business, the style/aesthetic you want for your digital character or ad campaign, asset count, and any references..."></textarea>
+        </div>
+
+        <!-- Honeypot anti-spam trap -->
+        <input type="text" id="inqHpWebsite" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;">
+
+        <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+
+        <button type="submit" id="submitBtn" class="submit-btn">Send Studio Inquiry &rarr;</button>
+        <p style="font-size:12.5px;color:var(--text-muted);text-align:center;margin-bottom:0;">Confidential intake. Your information is never shared and is used solely to reply to your project request.</p>
+      </form>
+
+      <div class="inquiry-success" id="inquirySuccess">
+        <div class="badge-row" style="justify-content:center;">
+          <span class="badge" style="border-color:rgba(16,185,129,0.45);color:#34d399;background:rgba(16,185,129,0.12);">INQUIRY RECEIVED</span>
+        </div>
+        <h2 style="font-size:28px;color:#fff;margin-top:4px;">Your brief has been delivered.</h2>
+        <div class="ref-badge" id="refIdBadge">REF: INQ-RECEIVED</div>
+        <p style="font-size:15px;color:var(--text-sub);max-width:460px;margin:0 auto 22px;">We received your inquiry and forwarded it directly to our review desk. We review every project personally and will reply straight to <strong id="confirmedClientEmail" style="color:#fff;">your email</strong> within 24–48 business hours.</p>
+        <a href="index.html">&larr; Back to Creator Media Studios</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div>
+      <a href="index.html">Home</a>
+      <a href="index.html#business-digital">Digital Ads &amp; Characters</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <p style="margin-top:10px;">&copy; 2026 Creator Media Studios (Creatormediastudios.com &bull; CreatorMediaLab). All rights reserved.</p>
+  </footer>
+
+  <script>
+    const INQUIRY_URL = 'https://secondary-pc.taile1557e.ts.net:8443/inquiry';
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const svc = params.get('service');
+      if (svc) {
+        const match = document.querySelector(`#servicesGroup input[data-key="${CSS.escape(svc)}"]`);
+        if (match) match.checked = true;
+        const charSel = document.getElementById('inqCharType');
+        if (svc === 'custom_character' && charSel) charSel.selectedIndex = 1;
+        if (svc === 'elena_cross' && charSel) charSel.selectedIndex = 2;
+        if (svc === 'digital_ads' && charSel) charSel.selectedIndex = 3;
+      }
+    });
+
+    async function handleInquirySubmit(e) {
+      e.preventDefault();
+      const statusEl = document.getElementById('formStatus');
+      const btn = document.getElementById('submitBtn');
+      statusEl.className = 'form-status';
+      statusEl.textContent = '';
+
+      const name = document.getElementById('inqName').value.trim();
+      const company = document.getElementById('inqCompany').value.trim();
+      const email = document.getElementById('inqEmail').value.trim();
+      const website_url = document.getElementById('inqWebsite').value.trim();
+      const character_type = document.getElementById('inqCharType').value;
+      const budget = document.getElementById('inqBudget').value;
+      const timeline = document.getElementById('inqTimeline').value;
+      const brief = document.getElementById('inqBrief').value.trim();
+      const website = document.getElementById('inqHpWebsite').value;
+
+      const services = Array.from(document.querySelectorAll('#servicesGroup input:checked')).map(el => el.value);
+      const deliverables = Array.from(document.querySelectorAll('#deliverablesGroup input:checked')).map(el => el.value);
+
+      if (name.length < 2) {
+        statusEl.className = 'form-status error';
+        statusEl.textContent = 'Please enter your name.';
+        return;
+      }
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        statusEl.className = 'form-status error';
+        statusEl.textContent = 'Please enter a valid work email so we can reply to your inquiry.';
+        return;
+      }
+      if (services.length === 0) {
+        statusEl.className = 'form-status error';
+        statusEl.textContent = 'Please select at least one service you are interested in.';
+        return;
+      }
+      if (brief.length < 10) {
+        statusEl.className = 'form-status error';
+        statusEl.textContent = 'Please share a brief description of your product, brand, or goals.';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Sending securely...';
+
+      let ok = false;
+      let refId = 'INQ-RECEIVED';
+      let errMsg = 'Unable to reach our studio inquiry desk right now. Please try again in a few minutes.';
+      try {
+        const res = await fetch(INQUIRY_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            site: 'creatormediastudios',
+            name, company, email, website_url,
+            services, deliverables, character_type,
+            budget, timeline, brief, website
+          })
+        });
+        const data = await res.json().catch(() => ({}));
+        ok = res.ok && data.ok;
+        if (ok && data.reference_id) refId = data.reference_id;
+        if (!ok && data.error) errMsg = data.error;
+      } catch (err) {}
+
+      if (!ok) {
+        statusEl.className = 'form-status error';
+        statusEl.textContent = errMsg;
+        btn.disabled = false;
+        btn.textContent = 'Send Studio Inquiry \u2192';
+        return;
+      }
+
+      document.getElementById('inquiryForm').style.display = 'none';
+      document.getElementById('refIdBadge').textContent = 'REF: ' + refId;
+      document.getElementById('confirmedClientEmail').textContent = email;
+      document.getElementById('inquirySuccess').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
